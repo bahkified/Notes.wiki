@@ -68,3 +68,11 @@ task wsdl2Java {
     }
 }
 ```
+
+#### Other examples
+* https://github.com/cwalker67/notify
+* https://github.com/gmateo/apache-cxf-example
+* http://javanils.blogspot.com/2013/02/generate-java-from-wsdl-with-gradle.html
+
+#### Resources
+Apache CXF: https://cxf.apache.org/docs/wsdl-to-java.html
