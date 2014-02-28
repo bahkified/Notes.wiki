@@ -1,0 +1,1 @@
+See [cargo plugin](http://cargo.codehaus.org/Merging+WAR+files) for Maven.
