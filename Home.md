@@ -5,3 +5,5 @@ Welcome to the Notes wiki!
 
 ## Technologies:
 * [Gradle](https://github.com/bahkified/Notes/wiki/Gradle)
+* Maven
+  * [Using Maven to deploy to tomcat7](https://github.com/bahkified/Notes/wiki/Deploy-to-Tomcat7-server-with-Maven)
