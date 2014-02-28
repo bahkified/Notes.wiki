@@ -75,5 +75,5 @@ Assuming the settings are correct, you just need to execute the `mvm tomcat7:dep
 
 
 ## Resources
-Tutorial: http://www.mkyong.com/maven/how-to-deploy-maven-based-war-file-to-tomcat/
-tomcat7-maven-plugin: http://tomcat.apache.org/maven-plugin-2.0/tomcat7-maven-plugin/
+* Tutorial: http://www.mkyong.com/maven/how-to-deploy-maven-based-war-file-to-tomcat/
+* tomcat7-maven-plugin: http://tomcat.apache.org/maven-plugin-2.0/tomcat7-maven-plugin/
