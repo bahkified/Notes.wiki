@@ -72,3 +72,8 @@ The ID field is the ID that is referenced in the `<server>` tag in the maven plu
 
 ## Deploying
 Assuming the settings are correct, you just need to execute the `mvm tomcat7:deploy` command. This will deploy the WAR file to the tomcat server.
+
+
+## Resources
+Tutorial: http://www.mkyong.com/maven/how-to-deploy-maven-based-war-file-to-tomcat/
+tomcat7-maven-plugin: http://tomcat.apache.org/maven-plugin-2.0/tomcat7-maven-plugin/
