@@ -8,4 +8,5 @@ Welcome to the Notes wiki!
   * [Executing wsdl2java command line tool in Gradle](https://github.com/bahkified/Notes/wiki/Executing-wsdl2Java-in-Gradle)
 * Maven
   * [Using Maven to deploy to tomcat7](https://github.com/bahkified/Notes/wiki/Deploy-to-Tomcat7-server-with-Maven)
+  * [Filtering resources with Maven](https://github.com/bahkified/Notes/wiki/Resource-Filtering-with-Maven)
   * [Profiles in Maven](https://github.com/bahkified/Notes/wiki/Maven-Profiles)
