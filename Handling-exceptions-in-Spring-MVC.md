@@ -96,3 +96,5 @@ With this class in place, a bean must be declared in the mvc context.
         <property name="defaultErrorView" value="uncaughtError"/>
     </bean>
 ```
+## Resources
+* Spring tutorial: http://spring.io/blog/2013/11/01/exception-handling-in-spring-mvc
