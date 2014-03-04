@@ -10,3 +10,5 @@ Welcome to the Notes wiki!
   * [Using Maven to deploy to tomcat7](https://github.com/bahkified/Notes/wiki/Deploy-to-Tomcat7-server-with-Maven)
   * [Filtering resources with Maven](https://github.com/bahkified/Notes/wiki/Resource-Filtering-with-Maven)
   * [Profiles in Maven](https://github.com/bahkified/Notes/wiki/Maven-Profiles)
+* Spring
+  * [Using properties in Spring](https://github.com/bahkified/Notes/wiki/Using-properties-in-Spring)
