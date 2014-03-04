@@ -12,3 +12,4 @@ Welcome to the Notes wiki!
   * [Profiles in Maven](https://github.com/bahkified/Notes/wiki/Maven-Profiles)
 * Spring
   * [Using properties in Spring](https://github.com/bahkified/Notes/wiki/Using-properties-in-Spring)
+  * [Introduction to Spring MVC](https://github.com/bahkified/Notes/wiki/Introduction-to-Spring-MVC)
