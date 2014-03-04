@@ -127,7 +127,7 @@ http://www.cyberciti.biz/faq/rhel-fedorta-linux-iptables-firewall-configuration-
 ##Clone and deploy app
 ```
 yum install git vim
-git clone ssh://mdllpbuilddev1/data1/git_repo/llp-master.git
+git clone <url>
 cd llp-master/llp-server/build/
 rake release --
 rake deploy_with_automation_jar ENV=local VERSION=1.3.0
