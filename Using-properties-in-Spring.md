@@ -1,4 +1,4 @@
-There are several options when using .properties files in Spring.
+There are several options when using .properties files in Spring. When using either of these methods, you must make sure that you pull the beans from the Spring context. If you directly instantiate the class, instead of getting it from Spring, the annotations will have no effect, so the injected properties will never be injected. They will always be null!
 
 ## @Value annotation
 You can use this annotation on an individual field in a class to automatically populate the field with the value from the properties file. For this to work properly, Spring must know about the properties file in the appropriate context.
@@ -48,3 +48,4 @@ public class SomeClass {
     }
 }
 ```
+
