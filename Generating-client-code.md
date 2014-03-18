@@ -1,5 +1,7 @@
 ## Apache CXF wsdl2java
 
+[The command line tool can be run from Gradle](https://github.com/bahkified/Notes/wiki/Generating-client-code)
+
 ## Apache Axis2 wsdl2java
 
 Command line tool, similar to Apache CXF for generating SOAP based web service client. To use it, run the command as below (without the linebreaks):
