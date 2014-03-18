@@ -1,6 +1,6 @@
 ## Apache CXF wsdl2java
 
-[The command line tool can be run from Gradle](https://github.com/bahkified/Notes/wiki/Generating-client-code)
+[The command line tool can be run from Gradle](https://github.com/bahkified/Notes/wiki/Executing-wsdl2Java-in-Gradle)
 
 ## Apache Axis2 wsdl2java
 
