@@ -134,10 +134,26 @@ rake deploy_with_automation_jar ENV=local VERSION=1.3.0
 ```
 
 #Setup shared folders between host and guest VM 
+
+```
 yum update
 reboot
-[Install VBox Guest Additions](http://wiki.centos.org/HowTos/Virtualization/VirtualBox/CentOSguest)
-https://www.virtualbox.org/manual/ch04.html#sharedfolders
 mount -t vboxsf [-o OPTIONS] vmshare ~/
+```
 
+Example:
+
+```
 sudo mount -t vboxsf -o uid=501,gid=502 llp llp
+```
+
+Sources:[Install VBox Guest Additions](http://wiki.centos.org/HowTos/Virtualization/VirtualBox/CentOSguest), 
+https://www.virtualbox.org/manual/ch04.html#sharedfolders
+
+
+#Java compiler
+The regular OpenJDK is not an actual JDK, instead it only has a JRE (no compiler). If you need the compiler, for example, to execute Gradle, you must install openjdk devel.
+
+```
+yum -y install java-1.7.0-openjdk-devel.x86_64
+```
