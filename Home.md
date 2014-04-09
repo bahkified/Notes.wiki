@@ -4,6 +4,8 @@ Welcome to the Notes wiki!
 * [Setting up a dev environment](https://github.com/bahkified/Notes/wiki/Setting-up-a-dev-environment)
 
 ## Technologies:
+* Git
+  * [Create a bare repository from a non-bare local repository](https://github.com/bahkified/Notes/wiki/Create-a-Bare-repository-from-a-local-repository-(non-bare))
 * [Gradle](https://github.com/bahkified/Notes/wiki/Gradle)
   * [Executing wsdl2java command line tool in Gradle](https://github.com/bahkified/Notes/wiki/Executing-wsdl2Java-in-Gradle)
   * [Project properties](https://github.com/bahkified/Notes/wiki/Using-project-properties-in-Gradle)
