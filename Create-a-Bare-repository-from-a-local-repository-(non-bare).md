@@ -24,3 +24,6 @@ git remote add dest <new_repo_url>
 git push --all dest
 ```
 You can now delete your old repo.
+
+## Resources
+* Stack Overflow thread: http://stackoverflow.com/questions/4820039/creating-a-copy-of-local-git-repository-on-a-remote-server
