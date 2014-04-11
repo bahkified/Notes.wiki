@@ -20,3 +20,5 @@ Welcome to the Notes wiki!
   * [Jade Templates with Spring MVC](https://github.com/bahkified/Notes/wiki/Jade-Templates-with-Spring-MVC)
 * Web Services
   * [Generating client code](https://github.com/bahkified/Notes/wiki/Generating-client-code)
+* Javascript
+  * [JQuery Bootstrap Validation](https://github.com/bahkified/Notes/wiki/JQuery-Bootstrap-Validator)
