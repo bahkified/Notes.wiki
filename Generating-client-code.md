@@ -2,6 +2,16 @@
 
 [The command line tool can be run from Gradle](https://github.com/bahkified/Notes/wiki/Executing-wsdl2Java-in-Gradle)
 
+Or run on the command line:
+
+```
+wsdl2java -fe jaxws21 -d ~/Laureate/torrens-payment-gateway/src/main/java/ -p net.laureate.sis.esb ~/Laureate/torrens-payment-gateway/src/main/resources/StudentInfoService.wsdl 
+```
+
+* **-fe jaxws21** generate client code that is compliant with JAX-WS 2.1
+* **-d &lt;arg&gt;** output directory of java code
+* **-p &lt;arg&gt;** target package name
+
 ## Apache Axis2 wsdl2java
 
 Command line tool, similar to Apache CXF for generating SOAP based web service client. To use it, run the command as below (without the linebreaks):
