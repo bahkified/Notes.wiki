@@ -5,7 +5,8 @@
 Or run on the command line:
 
 ```
-wsdl2java -fe jaxws21 -d ~/Laureate/torrens-payment-gateway/src/main/java/ -p net.laureate.sis.esb ~/Laureate/torrens-payment-gateway/src/main/resources/StudentInfoService.wsdl 
+wsdl2java -fe jaxws21 -d ~/Laureate/torrens-payment-gateway/src/main/java/ -p net.laureate.sis.esb     \
+~/Laureate/torrens-payment-gateway/src/main/resources/StudentInfoService.wsdl 
 ```
 
 * **-fe jaxws21** generate client code that is compliant with JAX-WS 2.1
