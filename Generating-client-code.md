@@ -36,4 +36,5 @@ com.cybersource.transaction -u
   * **-p &lt;arg&gt;** : specifies the package in which to place the generated classes. Overrides the target namespace specified in the WSDL.
 
 ## Resources
+* CXF wsdl2java reference: http://cxf.apache.org/docs/wsdl-to-java.html
 * Axis2 wsdl2java reference: http://axis.apache.org/axis2/java/core/docs/reference.html
