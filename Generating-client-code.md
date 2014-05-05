@@ -13,6 +13,9 @@ wsdl2java -fe jaxws21 -d ~/Laureate/torrens-payment-gateway/src/main/java/ -p ne
 * **-d &lt;arg&gt;** output directory of java code
 * **-p &lt;arg&gt;** target package name
 
+If information needs to go into the SOAP header, the following flag might need to be used:
+* **-exsh true** enables the processing of implicit SOAP headers. You may need to add a dependency to *cxf-rt-binding-soap* for this flag to work.
+
 ## Apache Axis2 wsdl2java
 
 Command line tool, similar to Apache CXF for generating SOAP based web service client. To use it, run the command as below (without the linebreaks):
