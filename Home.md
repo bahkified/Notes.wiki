@@ -28,3 +28,4 @@ Welcome to the Notes wiki!
 
 ## Misc Resources
 * [Regex debugger](https://www.debuggex.com/)
+* [Windows VM images for testing IE](http://modern.ie/en-us/virtualization-tools#downloads)
