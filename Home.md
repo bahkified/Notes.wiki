@@ -1,5 +1,8 @@
 Welcome to the Notes wiki!
 
+## Browsers
+* [IE compatibility madness](https://github.com/bahkified/Notes/wiki/Internet-Explorer---compatibility-madness)
+
 ## Environments:
 * [Setting up a dev environment](https://github.com/bahkified/Notes/wiki/Setting-up-a-dev-environment)
 
