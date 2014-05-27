@@ -87,3 +87,7 @@ project(':server') {
 ```
 
 This build script contains settings shared by both modules, such as shared external dependencies and the code repositories. It also contains settings specific to each module, including a dependency of the `server` module on the `persistence` module.
+
+##Resources
+* Official Gradle site: http://www.gradle.org/docs/current/userguide/multi_project_builds.html
+* Example: http://www.gridshore.nl/2010/09/08/my-first-steps-with-gradle-creating-a-multi-module-java-web-project-and-running-it-with-jetty/
