@@ -12,6 +12,7 @@ Welcome to the Notes wiki!
 * [Gradle](https://github.com/bahkified/Notes/wiki/Gradle)
   * [Executing wsdl2java command line tool in Gradle](https://github.com/bahkified/Notes/wiki/Executing-wsdl2Java-in-Gradle)
   * [Project properties](https://github.com/bahkified/Notes/wiki/Using-project-properties-in-Gradle)
+  * [Multi-module projects](https://github.com/bahkified/Notes/wiki/Multi-module-Projects)
 * Maven
   * [Using Maven to deploy to tomcat7](https://github.com/bahkified/Notes/wiki/Deploy-to-Tomcat7-server-with-Maven)
   * [Filtering resources with Maven](https://github.com/bahkified/Notes/wiki/Resource-Filtering-with-Maven)
