@@ -1,0 +1,1 @@
+Here will be notes on Spring Security, its use and configuration!
