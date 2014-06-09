@@ -18,6 +18,7 @@ Welcome to the Notes wiki!
   * [Filtering resources with Maven](https://github.com/bahkified/Notes/wiki/Resource-Filtering-with-Maven)
   * [Profiles in Maven](https://github.com/bahkified/Notes/wiki/Maven-Profiles)
 * Spring
+  * [Spring Security](https://github.com/bahkified/Notes/wiki/Spring-Security)
   * [Using properties in Spring](https://github.com/bahkified/Notes/wiki/Using-properties-in-Spring)
   * [Introduction to Spring MVC](https://github.com/bahkified/Notes/wiki/Introduction-to-Spring-MVC)
   * [Handling exceptions in Spring MVC](https://github.com/bahkified/Notes/wiki/Handling-exceptions-in-Spring-MVC)
