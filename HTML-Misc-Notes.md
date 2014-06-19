@@ -1,0 +1,1 @@
+* Short tags, ex: `<span ... />` might not render correctly! Instead, just use normal closing tags. `<span ...></span>`
