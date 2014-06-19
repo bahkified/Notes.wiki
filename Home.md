@@ -27,6 +27,8 @@ Welcome to the Notes wiki!
   * [Generating client code](https://github.com/bahkified/Notes/wiki/Generating-client-code)
 * Javascript
   * [JQuery Bootstrap Validation](https://github.com/bahkified/Notes/wiki/JQuery-Bootstrap-Validator)
+* HTML
+  * [Misc notes](https://github.com/bahkified/Notes/wiki/HTML-Misc-Notes)
 
 ## Misc Resources
 * [Regex debugger](https://www.debuggex.com/)
