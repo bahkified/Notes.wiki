@@ -177,3 +177,6 @@ Besides the regular Spring dependencies, you need to include the Velocity depend
     });
 </script>
 ```
+
+## Resources
+* http://sebastienayotte.wordpress.com/2009/03/20/using-velocity-layout-in-spring/
