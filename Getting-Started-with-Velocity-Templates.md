@@ -19,3 +19,7 @@ regular conditional block using Velocity syntax. To check for `NULL` values, you
 #end
 ```
 iterates over a list of objects. `$iterable` must be a Java iterable object, such as a List or an array.
+
+##Resources
+* Velocity Syntax guide: http://velocity.apache.org/engine/devel/user-guide.html
+* Getting Started: http://wiki.apache.org/velocity/VelocityAndSpringStepByStep
