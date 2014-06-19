@@ -29,6 +29,9 @@ Welcome to the Notes wiki!
   * [JQuery Bootstrap Validation](https://github.com/bahkified/Notes/wiki/JQuery-Bootstrap-Validator)
 * HTML
   * [Misc notes](https://github.com/bahkified/Notes/wiki/HTML-Misc-Notes)
+* Templating
+  * Velocity
+    * [Getting Started](https://github.com/bahkified/Notes/wiki/Getting-Started-with-Velocity-Templates)
 
 ## Misc Resources
 * [Regex debugger](https://www.debuggex.com/)
