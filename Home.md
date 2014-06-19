@@ -32,6 +32,7 @@ Welcome to the Notes wiki!
 * Templating
   * Velocity
     * [Getting Started](https://github.com/bahkified/Notes/wiki/Getting-Started-with-Velocity-Templates)
+    * [Layouts with Spring](https://github.com/bahkified/Notes/wiki/Using-Layouts-in-Velocity-with-Spring)
 
 ## Misc Resources
 * [Regex debugger](https://www.debuggex.com/)
