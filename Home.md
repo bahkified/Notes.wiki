@@ -23,6 +23,7 @@ Welcome to the Notes wiki!
   * [Introduction to Spring MVC](https://github.com/bahkified/Notes/wiki/Introduction-to-Spring-MVC)
   * [Handling exceptions in Spring MVC](https://github.com/bahkified/Notes/wiki/Handling-exceptions-in-Spring-MVC)
   * [Jade Templates with Spring MVC](https://github.com/bahkified/Notes/wiki/Jade-Templates-with-Spring-MVC)
+  * [Display a PDF with Spring MVC](https://github.com/bahkified/Notes/wiki/Display-PDF-using-Spring-MVC)
 * Web Services
   * [Generating client code](https://github.com/bahkified/Notes/wiki/Generating-client-code)
 * Javascript
