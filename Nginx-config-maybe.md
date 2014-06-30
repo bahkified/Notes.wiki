@@ -1,4 +1,4 @@
-This probably is run through a Puppet script.
+This probably is run through a Puppet script. The variables at the end are the configurations for a local deployment for testing.
 
 ## nginx.conf.erb
 
