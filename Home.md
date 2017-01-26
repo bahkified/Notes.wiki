@@ -28,6 +28,7 @@ Welcome to the Notes wiki!
   * [Generating client code](https://github.com/bahkified/Notes/wiki/Generating-client-code)
 * Javascript
   * [JQuery Bootstrap Validation](https://github.com/bahkified/Notes/wiki/JQuery-Bootstrap-Validator)
+  * [Unit testing with Jasmine/Karma](https://github.com/bahkified/Notes/wiki/Javascript-unit-testing-using-Jasmine-framework-and-Karma-test-runner)
 * HTML
   * [Misc notes](https://github.com/bahkified/Notes/wiki/HTML-Misc-Notes)
 * Templating
